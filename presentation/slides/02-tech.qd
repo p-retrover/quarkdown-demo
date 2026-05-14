@@ -1,0 +1,8 @@
+# LaTeX on the Big Screen {data-transition: "zoom"}
+
+Displaying equations with perfect resolution:
+
+$$ \nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t} $$
+
+- Vector-based rendering.
+- Thematic consistency.

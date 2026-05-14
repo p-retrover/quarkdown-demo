@@ -1,0 +1,11 @@
+# Thank You.
+### Leading After the Founder
+
+.html {
+  <div class="insight-card" style="margin-top: 3rem; text-align: center; border-left: none; border-top: 5px solid var(--gold);">
+    <p>For more information on executive leadership transitions and modular reporting systems, please visit our project portal.</p>
+    <div style="margin-top: 2rem; color: var(--gold); font-family: 'Libre Baskerville', serif;">
+      Questions & Discussion
+    </div>
+  </div>
+}

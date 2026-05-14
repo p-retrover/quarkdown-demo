@@ -1,0 +1,113 @@
+.include {data/config.qd}
+.include {lib/components.qd}
+
+.css {
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+
+  body {
+    font-family: 'Inter', sans-serif;
+    color: #1a1a1a;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* --- COVER PAGE --- */
+  .cover {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 10%;
+    border-left: 20px solid .accentColor;
+    background: #fafafa;
+  }
+  
+  .cover-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 5em;
+    margin: 0;
+    line-height: 1.1;
+  }
+  
+  .cover-sub {
+    font-size: 1.2em;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    margin-top: 20px;
+    color: .accentColor;
+  }
+
+  /* --- INTERIOR --- */
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    margin-top: 2em;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+  }
+
+  .lesson-card {
+    background: white;
+    border-left: 4px solid .accentColor;
+    padding: 25px;
+    margin: 30px 0;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    border-radius: 0 8px 8px 0;
+  }
+  
+  .lesson-label {
+    text-transform: uppercase;
+    font-size: 0.7em;
+    letter-spacing: 0.2em;
+    color: #888;
+    margin-bottom: 5px;
+  }
+  
+  .lesson-topic {
+    font-size: 1.4em;
+    font-weight: 700;
+  }
+
+  .teacher-note {
+    background: #fff8f0;
+    border: 1px dashed #e67e22;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+  }
+  
+  .note-header {
+    color: #e67e22;
+    font-weight: 700;
+    font-size: 0.8em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+}
+
+.docname {.courseTitle}
+.doctype {paged}
+
+.raw {
+  <div class="cover">
+    <div class="cover-title">.courseTitle</div>
+    <div class="cover-sub">.semester</div>
+  </div>
+}
+
+<<<
+
+# Course Overview
+
+Welcome to **.courseTitle**. This curriculum is designed to push the boundaries of modern machine learning techniques.
+
+**Lead Instructor:** .instructorName
+
+# Curriculum
+
+.teacherNote { Remind students that the first assignment is due next Friday. }
+
+.lesson {Advanced Gradient Descent}
+.lesson {Transformer Architectures}
+.lesson {Diffusion Models & GANs}

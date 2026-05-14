@@ -1,0 +1,27 @@
+.include {data/config.qd}
+
+.doctype {slides}
+
+.css {
+  .read {theme/corporate.css}
+}
+
+.slides transition:{slide} controls:{true}
+
+.include {slides/00-title.qd}
+<<<
+.include {slides/01-risks.qd}
+<<<
+.include {slides/02-planning.qd}
+<<<
+.include {slides/03-archetypes.qd}
+<<<
+.include {slides/04-success-factors.qd}
+<<<
+.include {slides/05-pitfalls.qd}
+<<<
+.include {slides/06-summary.qd}
+<<<
+.include {slides/07-references.qd}
+<<<
+.include {slides/08-thanks.qd}

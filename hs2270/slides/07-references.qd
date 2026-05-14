@@ -1,0 +1,22 @@
+# Sources & References
+### Documentation & Research Methodology
+
+.html {
+  <div class="ref-list">
+    <div class="ref-item">
+      <strong>Core Methodology:</strong> Analysis of founder CEO transitions and performance downturn risks. 
+      <em>Source: Harvard Business Review / Leadership Research Series.</em>
+    </div>
+    <div class="ref-item">
+      <strong>Case Study (Apple):</strong> Documentation of Steve Jobs's return and transition psychology.
+      <em>Source: Apple Leadership Archives.</em>
+    </div>
+    <div class="ref-item">
+      <strong>Case Study (Microsoft):</strong> The Chairperson-Advisor model of Bill Gates.
+      <em>Source: Microsoft Corporate History.</em>
+    </div>
+    <div class="ref-item">
+      <strong>Tools Used:</strong> Quarkdown for modular document generation; Reveal.js for high-performance presentation rendering; Mermaid.js for strategic diagramming.
+    </div>
+  </div>
+}

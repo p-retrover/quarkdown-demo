@@ -1,0 +1,33 @@
+.html { <div class="speaker-tag">Speaker 1: The Psychology</div> }
+
+# The Founder's Dilemma
+### High-Stakes Identity & Risk
+
+.html {
+  <div style="display: flex; gap: 40px; align-items: start;">
+    <div style="flex: 1.5;">
+      <ul>
+        <li class="fragment"><strong>Psychological Anchoring:</strong> The company as a reflection of self.</li>
+        <li class="fragment"><strong>Magnified Risk:</strong> Founder CEO transitions carry <strong>2-3x greater risk</strong> of failure.</li>
+        <li class="fragment"><strong>Identity Threat:</strong> Letting go feels like a threat to the life's work.</li>
+      </ul>
+    </div>
+    <div style="flex: 1;" class="fragment">
+      <div class="img-container">
+}
+
+![Steve Jobs](images/steve-jobs.jpg)
+
+.html {
+        <div class="img-attribution">Source: Wikimedia Commons / CC BY-SA 3.0</div>
+      </div>
+      <p style="font-size: 0.5em; opacity: 0.7; margin-top: 10px;"><em>The Jobs Case: Transition through return.</em></p>
+    </div>
+  </div>
+}
+
+.html {
+  <div class="insight-card fragment">
+    "These are psychological processes disguised as organizational ones."
+  </div>
+}

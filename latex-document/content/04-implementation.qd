@@ -1,0 +1,35 @@
+To put the theory into practice, we can implement the basic Gradient Descent algorithm in Python. The following code block demonstrates the iterative update process:
+
+```python
+import numpy as np
+
+def gradient_descent(gradient_func, start_val, learning_rate, n_iter=100):
+    x = start_val
+    for _ in range(n_iter):
+        diff = -learning_rate * gradient_func(x)
+        x += diff
+    return x
+
+# Example: Minimize f(x) = x^2 (gradient is 2x)
+f_grad = lambda x: 2 * x
+minimum = gradient_descent(f_grad, 10.0, 0.1)
+print(f"Minimum found at: {minimum}")
+```
+
+.box title:{Hyperparameter Sensitivity} type:{note} body:{
+  **Note:** The performance of Gradient Descent is highly sensitive to the learning rate $ \alpha $. Choosing a value that is too large can cause the algorithm to diverge, while a value that is too small can lead to extremely slow convergence.
+}
+
+## Optimization Workflow
+
+The following flowchart illustrates the logical flow of the optimization process:
+
+.mermaid code:{
+graph TD
+    Start([Start]) --> Init[Initialize parameters]
+    Init --> Eval[Compute Gradient]
+    Eval --> Update[Update Parameters]
+    Update --> Check{Converged?}
+    Check -- No --> Eval
+    Check -- Yes --> End([End])
+}

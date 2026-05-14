@@ -1,0 +1,38 @@
+.html { <div class="speaker-tag">Speaker 3: The Role</div> }
+
+# The Four Archetypes
+### Mapping the Founder’s Next chapter
+
+.html {
+  <div style="display: flex; gap: 30px; align-items: start;">
+    <div style="flex: 2; display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+      <div class="insight-card fragment">
+        <div style="color: var(--gold); font-weight: 700; font-size: 1.1em;">The Chairperson</div>
+        Prestige & Continuity.
+      </div>
+      <div class="insight-card fragment">
+        <div style="color: var(--gold); font-weight: 700; font-size: 1.1em;">Strategic Advisor</div>
+        Sounding board role.
+      </div>
+      <div class="insight-card fragment">
+        <div style="color: var(--gold); font-weight: 700; font-size: 1.1em;">Functional Leader</div>
+        Domain expert / CTO.
+      </div>
+      <div class="insight-card fragment">
+        <div style="color: var(--gold); font-weight: 700; font-size: 1.1em;">The Full Exit</div>
+        Clean break.
+      </div>
+    </div>
+    <div style="flex: 1;" class="fragment">
+      <div class="img-container">
+}
+
+![Whitney Wolfe Herd](images/techcrunch-gates.jpg)
+
+.html {
+        <div class="img-attribution">Source: TechCrunch / CC BY 2.0</div>
+      </div>
+      <p style="font-size: 0.5em; opacity: 0.7; margin-top: 10px;"><em>The Wolfe Herd Case: Strategic evolution of the founder.</em></p>
+    </div>
+  </div>
+}

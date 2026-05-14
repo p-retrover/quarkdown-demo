@@ -1,0 +1,12 @@
+# Data Visualization
+### Market Share Analysis
+
+.mermaid
+  pie title Distribution of Resources
+    "Research" : 45
+    "Development" : 30
+    "Testing" : 15
+    "Marketing" : 10
+
+- **Primary focus:** Heavy investment in R&D.
+- **Efficiency:** Lean marketing spend.

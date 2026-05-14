@@ -1,0 +1,47 @@
+.docname {Advanced Research Note}
+.docauthor {Omm Satyakam Behera}
+.doctype {paged}
+
+.center {
+  #! Advanced Research Note
+  **Omm Satyakam Behera**
+}
+
+.pagebreak
+
+.tableofcontents { Table of Contents }
+
+.css {
+  @page {
+    margin: 1in;
+  }
+  body {
+    font-family: "EB Garamond", serif;
+    font-size: 11pt;
+    line-height: 1.6;
+  }
+  h1, h2, h3 {
+    color: #2c3e50;
+  }
+  code, pre {
+    font-family: "Courier New", monospace !important;
+    background-color: #f8f9fa;
+    padding: 2px 4px;
+    border-radius: 4px;
+  }
+}
+
+# Introduction
+.include {content/01-intro.qd}
+
+# Mathematical Theory {#theory}
+.include {content/02-theory.qd}
+
+# Results and Discussion
+.include {content/03-results.qd}
+
+# Implementation and Workflow
+.include {content/04-implementation.qd}
+
+# Bibliography
+.bibliography {data/ref.bib}

@@ -1,0 +1,5 @@
+Optimization is the core mechanism that enables machine learning models to "learn" from data. Among the myriad of optimization techniques, **Gradient Descent** stands out as the most widely utilized algorithm, particularly in the training of deep neural networks.[^: This research is supported by a grant #12345]
+
+At its core, Gradient Descent is a first-order iterative optimization algorithm used to find a local minimum of a differentiable function. The basic intuition is simple: imagine a person standing on a mountain in a dense fog. To reach the bottom, they look at the slope of the ground directly beneath their feet and take a step in the steepest downward direction. 
+
+In this document, we will formally define the algorithm, present its mathematical foundation, and discuss its practical results when applied to large-scale datasets.

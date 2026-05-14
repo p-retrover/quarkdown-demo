@@ -1,0 +1,19 @@
+.function {lesson}
+  topic:
+  .raw {
+    <div class="lesson-card">
+      <div class="lesson-label">Topic</div>
+      <div class="lesson-topic">.topic</div>
+    </div>
+  }
+
+.function {teacherNote}
+  content:
+  .if {.isTeacherMode}
+    :
+    .raw {
+      <div class="teacher-note">
+        <div class="note-header">Instructor Guidance</div>
+        <div class="note-body">.content</div>
+      </div>
+    }

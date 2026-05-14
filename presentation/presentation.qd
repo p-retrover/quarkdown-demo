@@ -1,0 +1,36 @@
+.include {data/config.qd}
+
+.doctype {slides}
+
+.css {
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+
+  h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    text-transform: none;
+    color: inherit;
+  }
+  
+  p, li {
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+  }
+
+  section {
+    text-align: left;
+  }
+}
+
+.slides transition:{slide} controls:{true}
+
+.include {slides/00-title.qd}
+<<<
+.include {slides/01-intro.qd}
+<<<
+.include {slides/02-tech.qd}
+<<<
+.include {slides/03-roadmap.qd}
+<<<
+.include {slides/04-data.qd}
+<<<
+.include {slides/05-viz.qd}

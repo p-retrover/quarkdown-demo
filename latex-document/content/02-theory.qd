@@ -1,0 +1,12 @@
+Let $ J(\theta) $ be an objective function parameterized by a model's parameters $ \theta \in \mathbb{R}^d $. The goal of gradient descent is to find the optimal parameters $ \theta^* $ that minimize $ J(\theta) $, as explored in foundational physics literature .cite {feynman1960}. {#theory}
+
+The algorithm starts with an initial set of parameters $ \theta_0 $ and iteratively updates them using the gradient of the objective function. The parameter update rule for iteration $ t $ is given by:
+
+$$ \theta_{t+1} = \theta_t - \alpha \nabla J(\theta_t) $$
+
+Where:
+* $ \theta_t $: the parameters at step $ t $
+* $ \alpha $: the learning rate, a hyperparameter controlling the step size
+* $ \nabla J(\theta_t) $: the gradient of the objective function with respect to the parameters, evaluated at $ \theta_t $
+
+The choice of the learning rate $ \alpha $ is critical. If $ \alpha $ is too small, convergence will be slow. If $ \alpha $ is too large, the algorithm may oscillate or diverge completely.

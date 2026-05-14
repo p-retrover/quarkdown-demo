@@ -1,0 +1,5 @@
+.var {courseTitle} {Advanced Machine Learning}
+.var {semester} {Fall 2026}
+.var {instructorName} {Dr. Omm Satyakam Behera}
+.var {isTeacherMode} {true}
+.var {accentColor} {#2c3e50}

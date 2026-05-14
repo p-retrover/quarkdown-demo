@@ -1,0 +1,21 @@
+.html { <div class="speaker-tag">Speaker 4: The Successor</div> }
+
+# The Incoming Leader
+### Success Factors for the Transition
+
+.html {
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; font-size: 0.8em;">
+    <div class="insight-card">
+      <strong>Cultural Empathy</strong><br>Decoding the "unwritten rules" and rituals.
+    </div>
+    <div class="insight-card">
+      <strong>Stakeholder Savvy</strong><br>Navigating the founder, board, and legacy team.
+    </div>
+    <div class="insight-card">
+      <strong>Complementary Strengths</strong><br>Filling gaps in structure and scaling.
+    </div>
+    <div class="insight-card">
+      <strong>Emotional Resilience</strong><br>Surviving the isolation of the new role.
+    </div>
+  </div>
+}
